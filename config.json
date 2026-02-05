@@ -28,7 +28,7 @@
     },
     "images": {
       "background": "./assets/cybersecurity-concept-illustration.jpg",
-      "logo": "./assets/cybersecurity_log.png"
+      "logo": "./assets/cybersecurity_logo.png"
     },
     "qr": "https://cyberpen.io",
     "output": "cybersec-tip-arabic.png",

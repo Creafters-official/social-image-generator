@@ -132,7 +132,10 @@ class ImageGenerator {
     const height = config.dimensions?.height || 1080;
 
     await page.setViewport({ width, height });
-    await page.setContent(html, { waitUntil: 'networkidle0' });
+    await page.setContent(html, { 
+  waitUntil: 'domcontentloaded',
+  timeout: 60000 
+});
 
     // Take screenshot
     const outputPath = path.join(this.outputDir, config.output || 'image.png');
