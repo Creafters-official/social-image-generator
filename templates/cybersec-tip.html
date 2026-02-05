@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', 'Segoe UI', sans-serif;
+      width: 1080px;
+      height: 1080px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      overflow: hidden;
+      direction: rtl;
+    }
+
+    .background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.15;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 900px;
+      padding: 60px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.9));
+      border-radius: 30px;
+      border: 2px solid rgba(59, 130, 246, 0.3);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 50px;
+    }
+
+    .logo {
+      width: 70px;
+      height: 70px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .badge {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .title {
+      font-size: 56px;
+      font-weight: 900;
+      background: linear-gradient(135deg, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 40px;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .body {
+      font-size: 36px;
+      font-weight: 400;
+      color: #e2e8f0;
+      line-height: 1.8;
+      text-align: center;
+      margin-bottom: 50px;
+      padding: 40px;
+      background: rgba(59, 130, 246, 0.1);
+      border-right: 5px solid #3b82f6;
+      border-radius: 15px;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 30px;
+      border-top: 2px solid rgba(59, 130, 246, 0.3);
+    }
+
+    .author-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #3b82f6;
+    }
+
+    .author-info {
+      text-align: right;
+    }
+
+    .author {
+      font-size: 24px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #94a3b8;
+    }
+
+    .qr-code {
+      width: 120px;
+      height: 120px;
+      padding: 10px;
+      background: white;
+      border-radius: 15px;
+    }
+
+    .hashtags {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 20px;
+      color: #60a5fa;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <img class="background" src="{{background}}" alt="" />
+  
+  <div class="container">
+    <div class="header">
+      <div class="badge">🔐 نصيحة أمنية</div>
+      <img class="logo" src="{{logo}}" alt="Logo" />
+    </div>
+    
+    <h1 class="title">{{title}}</h1>
+    
+    <div class="body">{{body}}</div>
+    
+    <div class="footer">
+      <img class="qr-code" src="{{qr}}" alt="QR Code" />
+      
+      <div class="author-section">
+        <div class="author-info">
+          <div class="author">{{author}}</div>
+          <div class="subtitle">{{subtitle}}</div>
+        </div>
+        <img class="avatar" src="{{avatar}}" alt="Avatar" />
+      </div>
+    </div>
+
+    <div class="hashtags">{{hashtags}}</div>
+  </div>
+</body>
+</html>

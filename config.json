@@ -1,0 +1,40 @@
+[
+  {
+    "template": "modern-card",
+    "content": {
+      "title": "Clean Code Matters",
+      "body": "Write code that humans can read, not just machines. Your future self will thank you.",
+      "author": "Hafido Akoujar"
+    },
+    "images": {
+      "background": "./assets/hand-disinfecting-keyboard-surface-with-napkin.jpg",
+      "logo": "./assets/clean_code.png"
+    },
+    "qr": "https://github.com/hafidoakoujar",
+    "output": "clean-code-tip.png",
+    "dimensions": {
+      "width": 1080,
+      "height": 1080
+    }
+  },
+  {
+    "template": "cybersec-tip",
+    "content": {
+      "title": "نصيحة اليوم",
+      "body": "استخدم دائماً المصادقة الثنائية (2FA) لحماية حساباتك من الاختراق",
+      "author": "حفيظ أكوجار",
+      "subtitle": "مهندس أمن سيبراني",
+      "hashtags": "#أمن_المعلومات #الأمن_السيبراني #نصائح_تقنية"
+    },
+    "images": {
+      "background": "./assets/cybersecurity-concept-illustration.jpg",
+      "logo": "./assets/cybersecurity_log.png"
+    },
+    "qr": "https://cyberpen.io",
+    "output": "cybersec-tip-arabic.png",
+    "dimensions": {
+      "width": 1080,
+      "height": 1080
+    }
+  }
+]
