@@ -1,6 +1,103 @@
+# ============================================================
+# Node.js
+# ============================================================
 node_modules/
-output/*.png
-output/*.jpg
-.DS_Store
-*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+
+# ============================================================
+# TypeScript Build Output
+# ============================================================
+dist/
+build/
+*.tsbuildinfo
+
+# ============================================================
+# Generated Output Images
+# ============================================================
+output/
+
+# ============================================================
+# Environment & Secrets
+# ============================================================
 .env
+.env.local
+.env.development
+.env.test
+.env.production
+.env*.local
+*.pem
+*.key
+*.cert
+
+# ============================================================
+# Large / Binary Assets
+# Keep templates and small icons tracked, but exclude
+# heavy stock images that shouldn't live in git.
+# ============================================================
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+assets/*.webp
+assets/*.gif
+assets/*.mp4
+assets/*.mov
+# Allow placeholder or tracked small logos explicitly:
+# !assets/logos/brand-logo.png
+
+# ============================================================
+# OS & Editor Artifacts
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+
+# ============================================================
+# Logs & Diagnostics
+# ============================================================
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================================
+# Testing & Coverage
+# ============================================================
+coverage/
+.nyc_output/
+*.lcov
+
+# ============================================================
+# Miscellaneous
+# ============================================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tgz
+*.tar.gz
